@@ -1,44 +1,51 @@
-# C128 Desktop
+# Firelight C128 OS
 
 A desktop for the Commodore 128 in the style of AmigaOS Workbench, with a dock at the bottom of the screen.
 It runs in native C128 mode on the 40-column screen and is controlled with a joystick or a mouse.
 
-**This is a beta.** It has mostly been tested in the VICE emulator. Keep a backup of any disk you use it with.
+**This is a beta.** Keep a backup of any disk you use it with.
 
-![C128 Desktop with two disk windows](screenshot.png)
+![Firelight C128 OS with a disk window](screenshot.png)
 
-## Features
+## Download
 
-- Drive icons on the desktop for drives 8 to 11, with the type of drive recognised
-- Two disk windows side by side; drag files, folders or a whole selection from one to the other
-- Copy, move, rename and delete files, with a progress window
-- Trash that can be put back
-- Copy, rename and format disks
-- Notepad, calculator, settings and a shell with its own commands
-- Partitions on CMD HD drives, and the clock of a drive that has one
-- Works with JiffyDOS
-
-## Files
-
-The downloads are on the Releases page.
+The disk images are on the Releases page. All three hold the same files; pick the one for your drive.
 
 | File | For |
 |---|---|
-| `c128-desktop.d64` | 1541 disk image |
-| `c128-desktop.d71` | 1571 disk image |
-| `c128-desktop-hd.zip` | CMD HD image (unzip it first), set up as drive 10 |
-| `desktop.prg` | The main program only; it needs the other files from the disk images |
+| `c128-os.d64` | 1541 |
+| `c128-os.d71` | 1571 |
+| `c128-os.d81` | 1581 |
 
 ## Starting
 
-- **Disk:** put the disk in drive 8 and switch on or reset the C128. It starts by itself.
-- **HD image:** mount it as drive 10 and type `BOOT U10`.
+Put the disk in drive 8 and switch on or reset the C128. It starts by itself.
 
-All `.APP` and `.CLI` files belong to the `DESKTOP` file of the same version. Do not mix files from different versions.
+- Joystick in port 2, or a 1351 mouse in port 1
+- The programs on the disk belong together. Do not mix files from different versions.
+
+## Features
+
+- Icons for drives 8 to 11, with the type of drive recognised
+- Two disk windows side by side; drag files, folders or a whole selection from one to the other
+- Copy, move, rename and delete files, and a trash can you can restore from
+- Copy, rename and format disks
+- Folders on 1581, CMD HD and SD2IEC drives; partitions on a CMD HD
+- Notepad, with printing
+- Print a directory
+- Shell with its own commands
+- Calculator, SID player and settings
+- Terminal with ANSI (on the 80-column screen) and PETSCII, and a phone book
+- Works with JiffyDOS
+
+## Printing
+
+Printing uses a Commodore printer as device 4.
+With the printer emulation of a Pi1541: mount the disk image first, then switch on the printer on its web page. After printing, press **Flush & Print** there.
 
 ## Known limits
 
 - Two folders or partitions of the same drive cannot be open side by side.
-- After choosing Delete in the File menu, confirm with the Delete button in the window.
+- SD2IEC has not been tested on real hardware yet.
 
 (c) 2026 Firelight
