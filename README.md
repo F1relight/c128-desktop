@@ -5,17 +5,19 @@ It runs in native C128 mode on the 40-column screen and is controlled with a joy
 
 **This is a beta.** Keep a backup of any disk you use it with.
 
-![Firelight C128 OS with a disk window](screenshot.png)
-
 ## Download
 
-The disk images are on the Releases page. All three hold the same files; pick the one for your drive.
+All three disk images hold the same files; click the one for your drive.
 
-| File | For |
+| Download | For |
 |---|---|
-| `c128-os.d64` | 1541 |
-| `c128-os.d71` | 1571 |
-| `c128-os.d81` | 1581 |
+| [**c128-os.d64**](https://github.com/F1relight/c128-desktop/releases/download/v1.2-beta2/c128-os.d64) | 1541 |
+| [**c128-os.d71**](https://github.com/F1relight/c128-desktop/releases/download/v1.2-beta2/c128-os.d71) | 1571 |
+| [**c128-os.d81**](https://github.com/F1relight/c128-desktop/releases/download/v1.2-beta2/c128-os.d81) | 1581 |
+
+They are also in the ZIP file you get with **Code > Download ZIP**.
+
+![Firelight C128 OS with a disk window](screenshot.png)
 
 ## Starting
 
