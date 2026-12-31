@@ -1,6 +1,6 @@
 # Firelight C128 OS
 
-A desktop for the Commodore 128 in the style of AmigaOS Workbench, with a dock at the bottom of the screen.
+A modern desktop for the Commodore 128, with a dock at the bottom of the screen.
 It runs in native C128 mode on the 40-column screen and is controlled with a joystick or a mouse.
 
 **This is a beta.** Keep a backup of any disk you use it with.
