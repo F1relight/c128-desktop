@@ -38,10 +38,16 @@ Put the disk in drive 8 and switch on or reset the C128. It starts by itself.
 - Terminal with ANSI (on the 80-column screen) and PETSCII, and a phone book
 - Works with JiffyDOS
 
+## Recommended: pottendo's Pi1541
+
+No real drive at hand? We recommend [pottendo-Pi1541](https://github.com/pottendo/pottendo-Pi1541), a drive emulator for the Raspberry Pi.
+It can act as a 1541, 1571, 1581 or CMD HD, and it has a printer emulation that can send pages to a network printer.
+C128 OS is tested on a real C128 with version 3.1 Beta 1.
+
 ## Printing
 
 Printing uses a Commodore printer as device 4.
-With the printer emulation of a Pi1541: mount the disk image first, then switch on the printer on its web page. After printing, press **Flush & Print** there.
+With the printer emulation of pottendo's Pi1541: mount the disk image first, then switch on the printer on its web page. After printing, press **Flush & Print** there.
 
 ## Known limits
 
