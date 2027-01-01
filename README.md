@@ -11,9 +11,9 @@ All three disk images hold the same files; click the one for your drive.
 
 | Download | For |
 |---|---|
-| [**c128-os.d64**](https://github.com/F1relight/c128-desktop/releases/download/v1.2-beta2/c128-os.d64) | 1541 |
-| [**c128-os.d71**](https://github.com/F1relight/c128-desktop/releases/download/v1.2-beta2/c128-os.d71) | 1571 |
-| [**c128-os.d81**](https://github.com/F1relight/c128-desktop/releases/download/v1.2-beta2/c128-os.d81) | 1581 |
+| [**c128-os.d64**](https://github.com/F1relight/c128-desktop/releases/download/v1.2-beta3/c128-os.d64) | 1541 |
+| [**c128-os.d71**](https://github.com/F1relight/c128-desktop/releases/download/v1.2-beta3/c128-os.d71) | 1571 |
+| [**c128-os.d81**](https://github.com/F1relight/c128-desktop/releases/download/v1.2-beta3/c128-os.d81) | 1581 |
 
 They are also in the ZIP file you get with **Code > Download ZIP**.
 
@@ -31,9 +31,13 @@ Put the disk in drive 8 and switch on or reset the C128. It starts by itself.
 - Icons for drives 8 to 11, with the type of drive recognised
 - Two disk windows side by side; drag files, folders or a whole selection from one to the other
 - Copy, move, rename and delete files, and a trash can you can restore from
+- The programs of C128 OS are protected against renaming and deleting on the drive you start from
 - Copy, rename and format disks
+- Find files on all drives
 - Folders on 1581, CMD HD and SD2IEC drives; partitions on a CMD HD
 - Notepad, with printing
+- Writer, a word processor on the 80-column screen
+- Four games: Minesweeper, Reversi, Solitaire and Blocks; a SID tune can keep playing
 - Print a directory
 - Shell with its own commands
 - Calculator, SID player and settings
