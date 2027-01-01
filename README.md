@@ -26,6 +26,19 @@ Put the disk in drive 8 and switch on or reset the C128. It starts by itself.
 - Joystick in port 2, or a 1351 mouse in port 1
 - The programs on the disk belong together. Do not mix files from different versions.
 
+## On a CMD HD
+
+You can also run C128 OS from your own CMD HD, or from a drive emulator that acts as one. This example uses drive 10:
+
+1. Start C128 OS from the disk in drive 8.
+2. Double-click drive 8, then choose **File > Select all**.
+3. Click **Copy**, then click the icon of drive 10.
+4. Leave C128 OS. From now on, start it with `RUN"DESKTOP",U10`.
+
+The files go to the partition and folder that is open on the HD. Keep them all together there, and make that the default partition, so that C128 OS can find its programs.
+
+There is no ready-made HD image, because it would contain the CMD HD's own system software, which is not ours to share.
+
 ## Features
 
 - Icons for drives 8 to 11, with the type of drive recognised
