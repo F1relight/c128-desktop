@@ -60,7 +60,7 @@ The files go to the partition and folder that is open on the HD. Keep them all t
 - Commander, a file manager with two lists side by side and buttons for copy, move, rename, delete and more
 - RAM disk in a REU (a RAM expansion unit), used like any other drive
 - Support for the FREU cartridge, used as a REU
-- Uses a memory card with RAM banks 2 and 3, if there is one, to keep programs ready
+- RAM banks 2 and 3 as a cache, if you have a memory card with them: programs you have opened start again without loading from disk
 - Copy, move, rename and delete files, and a trash can you can restore from
 - The programs of C128 OS are protected against renaming and deleting on the drive you start from
 - Copy, rename and format disks
